@@ -1,0 +1,39 @@
+[Message: Preloader] BepInEx 6.0.0-be.674 - FallGuys_client_game
+[Message: Preloader] Built from commit 82077ec7c91c97f0e5f8ada5d178fd7ece6c0099
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2021.3.16f1
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Info   : Preloader] 0 patcher plugins loaded
+[Info   : Preloader] 0 assemblies discovered
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Warning:Il2CppInterop] GarbageCollector::RunFinalizer not found, disabling Il2CppObjectPool
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 2 plugins to load
+[Info   :   BepInEx] Loading [UnityExplorer 4.9.0]
+[Message:UnityExplorer] UnityExplorer 4.9.0 initializing...
+[Message:UnityExplorer] [UniverseLib] UniverseLib 1.5.1 initializing...
+[Warning:Il2CppInterop] GarbageCollector::RunFinalizer not found, disabling Il2CppObjectPool
+[Info   :Il2CppInterop] Registered mono type UniverseLib.UniversalBehaviour in il2cpp domain
+[Warning:Il2CppInterop] GarbageCollector::RunFinalizer not found, disabling Il2CppObjectPool
+[Info   :Il2CppInterop] Registered mono type UniverseLib.Runtime.Il2Cpp.Il2CppManagedEnumerator in il2cpp domain
+[Message:UnityExplorer] [UniverseLib] Finished UniverseLib initial setup.
+[Warning:Il2CppInterop] GarbageCollector::RunFinalizer not found, disabling Il2CppObjectPool
+[Info   :Il2CppInterop] Registered mono type UnityExplorer.ExplorerBehaviour in il2cpp domain
+[Message:UnityExplorer] Initialized UnityCrashPrevention for: Canvas.get_renderingDisplaySize
+[Info   :   BepInEx] Loading [Creative Expansion Pack CE 2.4.0]
+[Message:Creative Expansion Pack CE] Creative Expansion Pack CE 2.4
+[Message:   BepInEx] Chainloader startup complete
+[Message:UnityExplorer] [UniverseLib] Loaded Unhollowed modules in 2.615 seconds.
+[Message:UnityExplorer] [UniverseLib] Setup deobfuscation cache in 0.185 seconds.
+[Message:UnityExplorer] [UniverseLib] Initialized Legacy Input support
+[Message:UnityExplorer] [UniverseLib] 	 IL2CPP method has no corresponding pointer, aborting patch of UnityEngine.AssetBundle.UnloadAllAssetBundles
+[Warning:Il2CppInterop] GarbageCollector::RunFinalizer not found, disabling Il2CppObjectPool
+[Info   :Il2CppInterop] Registered mono type UniverseLib.AssetBundle in il2cpp domain
+[Message:UnityExplorer] [UniverseLib] Loaded modern bundle for Unity 2021.3.16f1
+[Message:UnityExplorer] [UniverseLib] UniverseLib 1.5.1 initialized.
+[Message:UnityExplorer] Creating UI...
+[Message:UnityExplorer] UnityExplorer 4.9.0 (IL2CPP) initialized.
